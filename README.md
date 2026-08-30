@@ -1,0 +1,1 @@
+# S06_Actividad_02_algebra_lineal_270809
